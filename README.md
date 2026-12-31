@@ -19,6 +19,19 @@ A lightweight native `exlaunch`-compatible (`subsdk9`) code plugin mod for **The
    ```
 2. Launch `totk-pc-recomp` (or run `./cutscene-pause-mod/rebuild.sh`) to incrementally rebuild with `CutscenePause` enabled.
 
+## Updating (Easy Multi-Device Script)
+To install or update this mod (along with `autobuild-vault` and `StaminaWarning`) from GitHub Releases and trigger the `totk-pc-recomp` rebuild automatically, use the standalone updater gist:
+**https://gist.github.com/amcolash/c6d4ca4b3956dd363d63b7ef1a181628**
+
+- **Linux / macOS / Steam Deck** (run inside your `<totk-pc-recomp>/` folder):
+  ```bash
+  curl -fsSLO https://gist.githubusercontent.com/amcolash/c6d4ca4b3956dd363d63b7ef1a181628/raw/update-mods.sh && chmod +x update-mods.sh && ./update-mods.sh
+  ```
+- **Windows (PowerShell)** (run inside your `<totk-pc-recomp>\` folder):
+  ```powershell
+  iwr https://gist.githubusercontent.com/amcolash/c6d4ca4b3956dd363d63b7ef1a181628/raw/update-mods.ps1 -OutFile update-mods.ps1; powershell -ExecutionPolicy Bypass -File .\update-mods.ps1
+  ```
+
 ## Building
 ```bash
 ./cutscene-pause-mod/build.sh
